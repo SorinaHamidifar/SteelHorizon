@@ -8,7 +8,7 @@
 
 # ---------- main.py ----------
 """
-Main entry point for HorizonFor.
+Main entry point for HorizonFor
 """
 
 from core.reliability import ReliabilityEngine
