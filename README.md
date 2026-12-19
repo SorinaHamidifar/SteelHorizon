@@ -8,7 +8,7 @@
 
 # ---------- main.py ----------
 """
-Main entry point for Hor.
+Main entry point for Horizon.
 """
 
 from core.reliability import ReliabilityEngine
